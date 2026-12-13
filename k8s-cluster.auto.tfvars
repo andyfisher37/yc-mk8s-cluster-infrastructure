@@ -1,1 +1,1 @@
-zone = "<зона_доступности>"
+zone = "<availability_zone>"
